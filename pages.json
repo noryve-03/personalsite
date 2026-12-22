@@ -5,6 +5,26 @@
   },
   "books": {
     "title": "Books",
+    "top2026": [
+      { "title": "The Struggle for Liberation: A History of the Rwandan Civil War, 1990–1994", "author": "John Burton Kegel", "url": "https://www.ohioswallow.com/9780821426272/the-struggle-for-liberation/" },
+      { "title": "Half a Life", "author": "V.S. Naipaul", "url": "https://www.penguinrandomhouse.com/books/119616/half-a-life-by-v-s-naipaul/9780375707285/" },
+      { "title": "The Sovereign Individual", "author": "James Dale Davidson and William Rees-Mogg", "url": "https://www.simonandschuster.com/books/The-Sovereign-Individual/James-Dale-Davidson/9780684832722" },
+      { "title": "How Asia Works", "author": "Joe Studwell", "url": "https://groveatlantic.com/book/how-asia-works/" },
+      { "title": "How Africa Works", "author": "Joe Studwell", "url": "https://groveatlantic.com/book/how-africa-works/" },
+      { "title": "The Technological Republic", "author": "Alexander Karp and Nicholas Zamiska", "url": "https://www.penguinrandomhouse.com/books/760945/the-technological-republic-by-alexander-c-karp-and-nicholas-w-zamiska/" },
+      { "title": "Apple in China", "author": "Patrick McGee", "url": "https://www.simonandschuster.net/books/Apple-in-China/Patrick-McGee/9781668053379" },
+      { "title": "The 12 Levers", "author": "Spencer Greenberg and Jeremy Stevenson", "url": "https://www.hachettebookgroup.com/titles/spencer-greenberg-phd/the-12-levers/9780306837463/" },
+      { "title": "The Optimist", "author": "Keach Hagey", "url": "https://wwnorton.co.uk/books/9781324075967-the-optimist" },
+      { "title": "Napoleon: A Life", "author": "Andrew Roberts", "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780143127857" },
+      { "title": "A Promised Land", "author": "Barack Obama", "url": "https://www.penguinrandomhouse.com/books/562882/a-promised-land-by-barack-obama/" },
+      { "title": "Ludwig Wittgenstein: Philosophy in the Age of Airplanes", "author": "Anthony Gottlieb", "url": "https://yalebooks.yale.edu/book/9780300285895/ludwig-wittgenstein/" },
+      { "title": "Roll the Calls", "author": "Ari Emanuel", "url": "https://www.penguinrandomhouse.com/books/835662/roll-the-calls-by-ari-emanuel/9798217209354/" },
+      { "title": "The AGI Chronicles", "author": "Kevin Roose", "url": "https://us.macmillan.com/books/9780374618759/theagichronicles/" },
+      { "title": "Impro", "author": "Keith Johnstone", "url": "https://www.bloomsbury.com/ca/impro-9781350017979/" },
+      { "title": "Ender's Game", "author": "Orson Scott Card", "url": "https://play.google.com/store/books/details/Ender_s_Game?hl=en_US&id=Ojqi8KbWuLwC" },
+      { "title": "Ender's Shadow", "author": "Orson Scott Card", "url": "https://academic.macmillan.com/academictrade/9780765374714/endersshadow/" },
+      { "title": "The Hitchhiker's Guide to the Galaxy", "author": "Douglas Adams", "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9780345391803" }
+    ],
     "read2025": [
       { "title": "The Gambler", "author": "Fyodor Dostoevsky", "url": "https://www.goodreads.com/book/show/12857" },
       { "title": "Laws of Human Nature", "author": "Robert Greene", "url": "https://www.goodreads.com/book/show/39330937" },
