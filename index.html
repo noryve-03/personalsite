@@ -792,7 +792,7 @@
 
                 } catch (error) {
                     console.error('Error loading pages data:', error);
-                    this.books = { read2025: [], currentlyReading: [] };
+                    this.books = { top2026: [], read2025: [], currentlyReading: [] };
                     this.awesomeLinks = { categories: {} };
                 }
             }
@@ -1025,15 +1025,17 @@
                     return;
                 }
 
-                const read2025Section = this.createElement('div', '', '<p>Books I read in 2025</p>');
-                const read2025List = this.createElement('ul');
-
-                this.books.read2025.forEach(book => {
-                    read2025List.appendChild(this.createLinkItem(book));
-                });
-
-                read2025Section.appendChild(read2025List);
-                booksContainer.appendChild(read2025Section);
+                for (const [heading, books] of [
+                    ['My top books of 2026', this.books.top2026],
+                    ['Books I read in 2025', this.books.read2025]
+                ]) {
+                    if (!books?.length) continue;
+                    const section = this.createElement('div', '', `<p>${heading}</p>`);
+                    const list = this.createElement('ul');
+                    books.forEach(book => list.appendChild(this.createLinkItem(book)));
+                    section.appendChild(list);
+                    booksContainer.appendChild(section);
+                }
 
                 const currentlyReadingSection = this.createElement('div', '', '<p>Currently reading or not finished:</p>');
                 const currentlyReadingList = this.createElement('ul');
